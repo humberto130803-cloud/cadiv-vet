@@ -1,0 +1,55 @@
+{
+  "google": {
+    "name": "Clínica de Diagnóstico Integral Veterinario (CADIV)",
+    "category": "Veterinario",
+    "address": "P.H. Millenium park, PB, Panamá, Provincia de Panamá",
+    "phone": "313-7394",
+    "website": "",
+    "hours": {
+      "miércoles": "Abierto las 24 horas"
+    },
+    "rating": "4.3",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Katherine Nuñez\n1 opinión",
+        "stars": "1",
+        "text": "PESIMA ATENCION Y PROFESIONALISMO!\nLLevamos a nuestra mascota para una cirujia y casi lo MATAN!\nal momento de ir a recoger a nuestra mascota. Pesima atencion empezando por la…"
+      },
+      {
+        "name": "Katherine Nuñez\n1 opinión",
+        "stars": "1",
+        "text": "PESIMA ATENCION Y PROFESIONALISMO!\nLLevamos a nuestra mascota para una cirujia y casi lo MATAN!\nal momento de ir a recoger a nuestra mascota. Pesima atencion empezando por la…"
+      },
+      {
+        "name": "Ivan Gonzalez\n2 opiniones · 2 fotos",
+        "stars": "1",
+        "text": "Fatal!! Más plata lo que cobran !! Los médicos te huyen! Empezamos por la oncóloga Vielka!! Falta de profesionalismo!!! Ni siquiera para dar una explicación de lo sucedido!!…"
+      },
+      {
+        "name": "Ivan Gonzalez\n2 opiniones · 2 fotos",
+        "stars": "1",
+        "text": "Fatal!! Más plata lo que cobran !! Los médicos te huyen! Empezamos por la oncóloga Vielka!! Falta de profesionalismo!!! Ni siquiera para dar una explicación de lo sucedido!!…"
+      },
+      {
+        "name": "Oriana Omaña\n5 opiniones · 8 fotos",
+        "stars": "5",
+        "text": "He visitado este lugar en dos ocasiones y quiero hablar desde mi experiencia personal.…"
+      },
+      {
+        "name": "Oriana Omaña\n5 opiniones · 8 fotos",
+        "stars": "5",
+        "text": "He visitado este lugar en dos ocasiones y quiero hablar desde mi experiencia personal.…"
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T00:28:32.234895"
+}
